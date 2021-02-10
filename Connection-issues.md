@@ -22,7 +22,9 @@ There are multiple solutions that Fari could use to fix this issue but they all 
 
 We could spin our own TURN server. Compared to the normal peer-to-peer scenario where users transfer their data between each other without any middleman, TURN servers are responsible for transferring all the data from one user to the other, which makes them very expensive to run. (min 400$ per year)
 
-We could also use a real-time database like Google Firebase, but this could also end up being expensive (~1$ per GB transferred per month with a minimum of 10GB, so more than 100$ per year.)
+We could also use a real-time database like Google Firebase, but this could also end up being expensive (~1$ per GB transferred per month with a minimum of 10GB, so more than 100$ per year)
+
+All of that said, we also need to consider the developer time / maintenance cost of maintaining those infrastructures.
 
 # Other options
 
@@ -34,4 +36,4 @@ http://fari.app/play-offline
 
 # One last thing
 
-It really saddens me to not be able to do more for this, but because Fari is free and I'm mostly working alone on this, the money and mostly the time investment required to be able to make Fari's online functionalities more reliable for everyone is too much.
+It really saddens me to not be able to do more for this, but because Fari is free, and I'm mostly working alone on this, the money and the time investment required to be able to make Fari's online functionalities more reliable for everyone is too big.
